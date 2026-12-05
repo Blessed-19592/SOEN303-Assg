@@ -292,3 +292,29 @@ body {
   margin: 2px 0 0;
   font-weight: 600;
 }
+
+/* Ticket badges */
+.status-badge,
+.priority-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.status-badge {
+  background: #fff3cd;
+  color: #8a6d0b;
+}
+.priority-low {
+  background: #d9f0e1;
+  color: #15663a;
+}
+.priority-medium {
+  background: #fff3cd;
+  color: #8a6d0b;
+}
+.priority-high {
+  background: #fadbd8;
+  color: #c0392b;
+}
