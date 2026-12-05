@@ -318,3 +318,24 @@ body {
   background: #fadbd8;
   color: #c0392b;
 }
+
+/* Radio buttons and cost preview */
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 400 !important;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+.radio-option input {
+  width: auto;
+  accent-color: #1b7a43;
+}
+.cost-preview {
+  background: #e3f4e8;
+  border: 1px solid #c5e5d0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin: 0 0 14px;
+}
