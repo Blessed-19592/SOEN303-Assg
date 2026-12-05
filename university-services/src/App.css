@@ -339,3 +339,23 @@ body {
   border-radius: 6px;
   margin: 0 0 14px;
 }
+
+/* Feedback form */
+.rating-row {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.char-counter {
+  align-self: flex-end;
+  font-size: 0.8rem;
+  color: #5b6b7b;
+  margin-top: 4px;
+}
+.char-counter.limit {
+  color: #c0392b;
+  font-weight: 600;
+}
+.form-card form > .radio-option {
+  margin-bottom: 16px;
+}
